@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  background: rgb(192, 192, 192);
+}
+.object {
+  align-items: center;
+  flex: 0 0 180px;
+  gap: 16px;
+  max-width: 760px;
+  margin: 0px auto;
+  padding: 18px;
+  background: rgb(255, 255, 255);
+  border: 1px solid gray;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.js {
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(255, 255, 255);
+  background: rgb(139, 92, 246);
+  border-radius: 8px;
+  font-weight: 800;
+  box-sizing: border-box;
+}
+
+.g0 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.g1 {
+  display: flex;
+  gap: 20px;
+}
+
+.g2 {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  align-items: flex-start;
+}
+
+.head {
+  font-weight: 800;
+}
+.cap {
+  margin-top: 4px;
+  color: #64748b;
+  font-size: 14px;
+}
+.open {
+  padding: 9px 14px;
+  color: white;
+  background: #151a22;
+  border-radius: 10px;
+  border: 0px;
+  font-weight: 650;
+  box-sizing: border-box;
+}
+.nav-btn {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.btn-next {
+  margin-top: 30px;
+  padding: 10px 18px;
+  margin-right: 10px;
+  background: #007bff;
+  color: #fff;
+  text-decoration: none;
+}
+.btn-back {
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-top: 30px;
+  background: #6c757d;
+  color: #fff;
+  text-decoration: none;
+}
